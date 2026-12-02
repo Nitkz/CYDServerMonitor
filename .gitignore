@@ -1,0 +1,47 @@
+# Visual Studio / MSVC
+.vs/
+Debug/
+Release/
+x64/
+Win32/
+bin/
+obj/
+build/
+*.user
+*.aps
+RCa*
+*.suo
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+*.tlog
+*.log
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.res
+*.exe
+*.lib
+*.dll
+*.recipe
+*.lastbuildstate
+*.FileListAbsolute.txt
+
+# PlatformIO / ESP32
+.pio/
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+
+# Secrets & local runtime config
+CYDDisplay/include/secrets.h
+CYDServerAgent.ini
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
